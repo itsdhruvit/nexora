@@ -1,5 +1,5 @@
 # NEXORA OS
 
-A glasses-first workspace for Meta Ray-Ban Display. This public test includes the original visual interface, offline utilities, notes, tasks and layout settings only. AI endpoints are disabled. No private server code, credentials or personal records are included.
+Glasses-first workspace for Meta Ray-Ban Display. The public build includes gesture-friendly utilities, keypad calculator, notes and tasks, live Wikipedia search, and external travel and media links. Internet search sends only the submitted search query; opening external links uses the destination service.
 
-Use dummy data while testing. Native hardware access and live AI require the separately configured private companion and gateway.
+Live AI and native glasses access require the separately configured private companion and authenticated gateway. No private server code, credentials or personal records are included. Media is for stationary use only; driving directions should be audio-first.
